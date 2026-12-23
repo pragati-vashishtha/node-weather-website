@@ -46,10 +46,10 @@ app.get('/help', (req, res) => {                                     //dynamic c
     })
 })
 
-app.get('', (req, res) => {                       // requet(req) & response(res) as paramenters
-    // res.send('Hello Express!')                 // render html or JSON
-    res.send('<h1>Weather</h1>')
-})
+// app.get('', (req, res) => {                       // requet(req) & response(res) as paramenters
+//     // res.send('Hello Express!')                 // render html or JSON
+//     res.send('<h1>Weather</h1>')
+// })
 
 // app.get('/help', (req, res) => { 
 //     res.send([{name: 'Pragati'}, {name: 'Ginnu'}])

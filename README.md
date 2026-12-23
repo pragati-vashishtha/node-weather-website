@@ -23,7 +23,7 @@ A location-based weather application built with Node.js and Express. Users can s
 ## Project Structure
 
 ```text
-node-weather-website/
+nodejs-weather-website/
 ├── public/
 │   ├── css/
 │   ├── img/
