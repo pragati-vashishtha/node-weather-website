@@ -1,3 +1,5 @@
+require('dotenv').config();
+
 const path = require('path');
 const express = require('express')      //express is a function
 const hbs = require('hbs')
